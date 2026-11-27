@@ -16,3 +16,4 @@ jiter<0.19
 streamlit
 pydantic
 pydantic[email]
+grandalf
